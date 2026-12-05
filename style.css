@@ -2447,3 +2447,64 @@ select:focus-visible {
         font-size: 25px;
     }
 }
+
+
+/* =====================================================
+   SITE-WIDE CONSISTENCY FIXES — DECEMBER 2026
+   Keeps page headers, hero headings, and navigation consistent.
+   ===================================================== */
+
+.brand {
+    text-decoration: none;
+}
+
+.brand h1 {
+    margin: 0;
+}
+
+.brand p {
+    margin: 4px 0 18px;
+}
+
+.hero h1,
+.hero h2 {
+    color: var(--white);
+}
+
+/* Give the Money hero a more balanced heading size. */
+.money-hero h2 {
+    font-size: clamp(34px, 4.2vw, 48px);
+    line-height: 1.12;
+    max-width: 780px;
+}
+
+/* Keep the homepage headline prominent without overpowering the hero. */
+.hero:not(.money-hero) h2 {
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.12;
+}
+
+/* Navigation and header alignment across all pages. */
+.site-header .header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.site-header nav {
+    width: 100%;
+}
+
+.site-header nav a {
+    text-decoration: none;
+}
+
+@media (max-width: 650px) {
+    .money-hero h2 {
+        font-size: clamp(32px, 8vw, 40px);
+    }
+
+    .hero:not(.money-hero) h2 {
+        font-size: clamp(36px, 8vw, 44px);
+    }
+}
