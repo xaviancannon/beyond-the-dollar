@@ -2865,3 +2865,66 @@ body:has(nav a[href="indicators.html"].active) .hero { background: linear-gradie
 body:has(nav a[href="indicators.html"].active) .hero .eyebrow { color: #d6e2ff; }
 body:has(nav a[href="index.html"].active) .hero,
 body:has(nav a[href="tools.html"].active) .hero { background: linear-gradient(118deg, #14234a 0%, #1c3970 58%, #17617a 100%); }
+
+
+/* =====================================================
+   POLISH FIXES — BUSINESS RESULTS, PAGE BACKGROUNDS, FLAGS
+   ===================================================== */
+
+/* Keep the main canvas visibly tinted rather than plain white. */
+body {
+    background-color: #edf3ff;
+    background-image:
+        radial-gradient(ellipse at 6% 8%, rgba(53,109,255,.13) 0, rgba(53,109,255,0) 34rem),
+        radial-gradient(ellipse at 94% 28%, rgba(32,169,210,.12) 0, rgba(32,169,210,0) 32rem),
+        radial-gradient(ellipse at 50% 92%, rgba(128,97,232,.07) 0, rgba(128,97,232,0) 36rem),
+        linear-gradient(180deg, #edf3ff 0%, #f5f8ff 48%, #edf5fb 100%);
+    background-attachment: fixed;
+}
+
+/* The shared white-card styling must not override the dark financial KPI cards. */
+.business-results-grid .business-result-card {
+    background: #101b3c;
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,.10);
+    box-shadow: 0 12px 28px rgba(16,27,60,.14);
+}
+.business-results-grid .business-result-card span,
+.business-results-grid .business-result-card small {
+    color: #d5e0f5;
+}
+.business-results-grid .business-result-card strong {
+    color: #ffffff;
+}
+.business-results-grid .business-result-card.business-profit-card.positive-profit {
+    background: linear-gradient(135deg, #123b32, #12634e);
+}
+.business-results-grid .business-result-card.business-profit-card.negative-profit {
+    background: linear-gradient(135deg, #7f2932, #a83d48);
+}
+.business-results-grid .business-result-card.business-profit-card.zero-profit {
+    background: linear-gradient(135deg, #344256, #465b75);
+}
+
+/* Inline country flags render consistently without relying on emoji fonts. */
+.country-flag-svg {
+    display: block;
+    width: 42px;
+    height: 30px;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 7px rgba(16,27,60,.16);
+    flex: 0 0 auto;
+}
+.global-icon:has(.country-flag-svg) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 54px;
+    background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body { background-attachment: scroll; }
+}
