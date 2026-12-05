@@ -1,128 +1,271 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Explore international trade, exchange rates, comparative advantage, trade barriers, and the institutions that shape the global economy.">
     <title>Global Economy | Beyond the Dollar</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>Beyond the Dollar</h1>
-        <p>Understanding Money & the World Economy</p>
-
-        <nav>
-    <a href="index.html">Home</a>
-    <a href="money.html">Money</a>
-    <a href="economics.html">Economics</a>
-    <a href="business.html">Business</a>
-    <a href="global.html">Global Economy</a>
-    <a href="europe.html">Europe</a>
-    <a href="tools.html">Tools</a>
-</nav>
+    <header class="site-header">
+        <div class="header-content">
+            <a class="brand" href="index.html">
+                <h1>Beyond the Dollar</h1>
+                <p>Understanding Money &amp; the World Economy</p>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="money.html">Money</a>
+                <a href="economics.html">Economics</a>
+                <a href="business.html">Business</a>
+                <a class="active" href="global.html" aria-current="page">Global Economy</a>
+                <a href="europe.html">Europe</a>
+                <a href="tools.html">Tools</a>
+                <a href="indicators.html">Indicators</a>
+            </nav>
+        </div>
     </header>
 
     <main>
-
-        <section class="hero">
-            <h2>Global Economy</h2>
-
-            <p>
-                Understanding how countries, businesses, and
-                financial markets are connected.
-            </p>
+        <section class="hero global-hero">
+            <div class="hero-content">
+                <p class="eyebrow">The world economy</p>
+                <h2>Global Economy</h2>
+                <p>Explore how countries trade, exchange currencies, specialize, and depend on one another in an interconnected world.</p>
+                <div class="hero-actions">
+                    <a class="primary-link" href="#global-foundations">Explore the fundamentals</a>
+                    <a class="secondary-link" href="#global-glossary">Key terms</a>
+                </div>
+            </div>
         </section>
 
-        <section class="card">
-            <h2>🌎 What Is the Global Economy?</h2>
-
-            <p>
-                The global economy is the network of economic activity
-                that connects countries around the world.
-            </p>
-
-            <p>
-                Countries trade goods and services, exchange currencies,
-                invest in one another, and depend on international supply
-                chains.
-            </p>
+        <section class="global-intro" id="global-foundations">
+            <div class="section-heading">
+                <p class="eyebrow">01 / The big picture</p>
+                <h2>What is the global economy?</h2>
+                <p>The global economy is the network of economic activity connecting countries around the world. Goods, services, money, investments, technology, and workers can cross national borders, linking businesses and consumers across continents.</p>
+            </div>
+            <div class="global-overview-grid">
+                <article class="global-overview-card">
+                    <span class="global-icon" aria-hidden="true">🚢</span>
+                    <h3>Trade</h3>
+                    <p>Countries buy and sell goods and services across borders, giving consumers access to products made around the world.</p>
+                </article>
+                <article class="global-overview-card">
+                    <span class="global-icon" aria-hidden="true">💱</span>
+                    <h3>Currency</h3>
+                    <p>Exchange rates determine how much one currency is worth in relation to another and influence international transactions.</p>
+                </article>
+                <article class="global-overview-card">
+                    <span class="global-icon" aria-hidden="true">🔗</span>
+                    <h3>Interdependence</h3>
+                    <p>Countries and companies rely on international suppliers, customers, transportation networks, and financial markets.</p>
+                </article>
+            </div>
         </section>
 
-        <section class="card">
-            <h2>🚢 International Trade</h2>
-
-            <p>
-                International trade occurs when countries buy and sell
-                goods and services from one another.
-            </p>
-
-            <h3>Exports</h3>
-
-            <p>
-                Exports are goods and services sold to buyers in other
-                countries.
-            </p>
-
-            <h3>Imports</h3>
-
-            <p>
-                Imports are goods and services purchased from other
-                countries.
-            </p>
+        <section class="global-section">
+            <div class="section-heading">
+                <p class="eyebrow">02 / International trade</p>
+                <h2>Why do countries trade?</h2>
+                <p>International trade occurs when countries buy and sell goods and services with one another. Trade allows countries to access products they do not produce efficiently or cannot easily produce at home.</p>
+            </div>
+            <div class="global-two-column">
+                <article class="global-concept-card">
+                    <h3>Exports</h3>
+                    <p>Exports are goods and services produced in one country and sold to buyers in another country.</p>
+                    <div class="global-example"><strong>Example</strong><p>If a company in Japan sells cars to customers in Canada, those cars are Japanese exports.</p></div>
+                </article>
+                <article class="global-concept-card">
+                    <h3>Imports</h3>
+                    <p>Imports are goods and services purchased from another country by consumers, businesses, or governments at home.</p>
+                    <div class="global-example"><strong>Example</strong><p>If a store in the United States buys coffee produced in Colombia, that coffee is a U.S. import.</p></div>
+                </article>
+            </div>
+            <div class="global-highlight">
+                <h3>Trade balance</h3>
+                <p>A country's trade balance compares the value of its exports with the value of its imports over a period of time. When exports exceed imports, it has a <strong>trade surplus</strong>. When imports exceed exports, it has a <strong>trade deficit</strong>. These figures are one part of a country's broader economic relationship with the rest of the world.</p>
+            </div>
         </section>
 
-        <section class="card">
-            <h2>💱 Exchange Rates</h2>
-
-            <p>
-                An exchange rate describes how much one country's currency
-                is worth relative to another country's currency.
-            </p>
-
-            <p>
-                Exchange rates can affect international trade, travel,
-                investments, and the prices of imported goods.
-            </p>
+        <section class="global-section">
+            <div class="section-heading">
+                <p class="eyebrow">03 / Specialization</p>
+                <h2>Comparative advantage</h2>
+                <p>Comparative advantage is the ability to produce a good or service at a lower opportunity cost than another producer. It helps explain why countries can benefit from specializing and trading, even when one country is more productive at making every product.</p>
+            </div>
+            <div class="global-feature">
+                <div class="global-feature-icon" aria-hidden="true">⚖️</div>
+                <div>
+                    <h3>Opportunity cost matters</h3>
+                    <p>Imagine two countries that can produce both clothing and wheat. If one country gives up less wheat production when it makes clothing, it has a comparative advantage in clothing. The other country may have a comparative advantage in wheat.</p>
+                    <p>By specializing according to comparative advantage and trading, both countries may be able to consume more than they could through self-sufficient production alone.</p>
+                </div>
+            </div>
         </section>
 
-        <section class="card">
-            <h2>🔗 Economic Interdependence</h2>
-
-            <p>
-                Countries are economically interconnected. A change in
-                one part of the world can sometimes affect businesses,
-                consumers, and markets in other countries.
-            </p>
-
-            <p>
-                Global supply chains are one example of this
-                interdependence. A product may be designed in one country,
-                use materials from several others, and be assembled
-                somewhere else.
-            </p>
+        <section class="global-section">
+            <div class="section-heading">
+                <p class="eyebrow">04 / Currency and finance</p>
+                <h2>Exchange rates</h2>
+                <p>An exchange rate describes how much one country's currency is worth relative to another country's currency. Currency values can change as demand and supply for currencies shift.</p>
+            </div>
+            <div class="global-two-column">
+                <article class="global-concept-card">
+                    <h3>When a currency appreciates</h3>
+                    <p>Appreciation means a currency increases in value relative to another currency. Holding other factors constant, foreign goods may become less expensive for domestic buyers, while domestic exports may become more expensive for foreign buyers.</p>
+                </article>
+                <article class="global-concept-card">
+                    <h3>When a currency depreciates</h3>
+                    <p>Depreciation means a currency decreases in value relative to another currency. Holding other factors constant, imports may become more expensive for domestic buyers, while domestic exports may become less expensive for foreign buyers.</p>
+                </article>
+            </div>
+            <div class="global-highlight">
+                <h3>Why exchange rates matter</h3>
+                <p>Exchange rates can affect international travel, the cost of imported products, business revenue earned overseas, and the value of foreign investments. The actual effect depends on factors such as contracts, pricing decisions, and how much a business relies on imports or exports.</p>
+            </div>
         </section>
 
-        <section class="card">
-            <h2>📊 Comparative Advantage</h2>
-
-            <p>
-                Comparative advantage is the idea that countries can
-                benefit from specializing in goods and services they can
-                produce at a lower opportunity cost.
-            </p>
-
-            <p>
-                This concept helps explain why countries trade with one
-                another rather than producing everything themselves.
-            </p>
+        <section class="global-section">
+            <div class="section-heading">
+                <p class="eyebrow">05 / Trade policy</p>
+                <h2>Trade barriers and tariffs</h2>
+                <p>Governments sometimes create policies that affect how easily goods and services move across borders. These policies can protect certain domestic industries, raise government revenue, or pursue other economic and political goals.</p>
+            </div>
+            <div class="global-overview-grid global-policy-grid">
+                <article class="global-overview-card">
+                    <span class="global-icon" aria-hidden="true">🧾</span>
+                    <h3>Tariffs</h3>
+                    <p>A tariff is a tax on an imported good. It can make imported products more expensive and may give domestic producers a price advantage.</p>
+                </article>
+                <article class="global-overview-card">
+                    <span class="global-icon" aria-hidden="true">📦</span>
+                    <h3>Quotas</h3>
+                    <p>An import quota limits the quantity of a particular good that can enter a country during a specified period.</p>
+                </article>
+                <article class="global-overview-card">
+                    <span class="global-icon" aria-hidden="true">📋</span>
+                    <h3>Regulations</h3>
+                    <p>Product standards, safety rules, and customs procedures can affect the cost and difficulty of international trade.</p>
+                </article>
+            </div>
+            <div class="global-highlight">
+                <h3>There are trade-offs</h3>
+                <p>Trade barriers may support some domestic producers, but they can also raise costs for businesses that use imported materials and for consumers who buy imported products. Other countries may respond with barriers of their own.</p>
+            </div>
         </section>
 
+        <section class="global-section">
+            <div class="section-heading">
+                <p class="eyebrow">06 / Connected production</p>
+                <h2>Global supply chains</h2>
+                <p>A supply chain is the network of people, businesses, and processes involved in making and delivering a product. Many products rely on several countries before they reach the customer.</p>
+            </div>
+            <div class="global-supply-chain">
+                <div class="supply-step">
+                    <span>01</span>
+                    <h3>Raw materials</h3>
+                    <p>Natural resources and basic materials are gathered or produced.</p>
+                </div>
+                <div class="supply-arrow" aria-hidden="true">→</div>
+                <div class="supply-step">
+                    <span>02</span>
+                    <h3>Components</h3>
+                    <p>Suppliers turn materials into parts used in a finished product.</p>
+                </div>
+                <div class="supply-arrow" aria-hidden="true">→</div>
+                <div class="supply-step">
+                    <span>03</span>
+                    <h3>Assembly</h3>
+                    <p>Parts are brought together and assembled into the final product.</p>
+                </div>
+                <div class="supply-arrow" aria-hidden="true">→</div>
+                <div class="supply-step">
+                    <span>04</span>
+                    <h3>Distribution</h3>
+                    <p>Finished products are transported to stores and customers.</p>
+                </div>
+            </div>
+            <div class="global-feature">
+                <div class="global-feature-icon" aria-hidden="true">🌐</div>
+                <div>
+                    <h3>Interdependence creates both opportunity and risk</h3>
+                    <p>International supply chains can help businesses find specialized suppliers and reach more customers. However, disruptions such as transportation delays, natural disasters, or shortages can affect production in multiple countries.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="global-section">
+            <div class="section-heading">
+                <p class="eyebrow">07 / International cooperation</p>
+                <h2>Global economic institutions</h2>
+                <p>Several international organizations work with countries on trade, financial stability, development, and economic cooperation.</p>
+            </div>
+            <div class="global-institution-grid">
+                <article class="global-institution-card">
+                    <h3>World Trade Organization (WTO)</h3>
+                    <p>Provides a forum for trade negotiations and helps establish and administer rules for international trade between member economies.</p>
+                </article>
+                <article class="global-institution-card">
+                    <h3>International Monetary Fund (IMF)</h3>
+                    <p>Works to support international monetary cooperation and financial stability. It also provides policy advice and financial assistance to eligible countries.</p>
+                </article>
+                <article class="global-institution-card">
+                    <h3>World Bank</h3>
+                    <p>Provides financing, research, and expertise for development projects and efforts to reduce poverty and improve living conditions.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="global-section" id="global-glossary">
+            <div class="section-heading">
+                <p class="eyebrow">08 / Essential vocabulary</p>
+                <h2>Global economy glossary</h2>
+                <p>Review these important terms as you explore international economics.</p>
+            </div>
+            <div class="global-glossary-grid">
+                <article class="global-glossary-item"><h3>Globalization</h3><p>The growing connection of economies through trade, investment, technology, and movement of information.</p></article>
+                <article class="global-glossary-item"><h3>Export</h3><p>A good or service sold to a buyer in another country.</p></article>
+                <article class="global-glossary-item"><h3>Import</h3><p>A good or service purchased from another country.</p></article>
+                <article class="global-glossary-item"><h3>Exchange rate</h3><p>The price of one currency expressed in another currency.</p></article>
+                <article class="global-glossary-item"><h3>Trade surplus</h3><p>A situation in which the value of exports is greater than the value of imports.</p></article>
+                <article class="global-glossary-item"><h3>Trade deficit</h3><p>A situation in which the value of imports is greater than the value of exports.</p></article>
+                <article class="global-glossary-item"><h3>Tariff</h3><p>A tax imposed on an imported good.</p></article>
+                <article class="global-glossary-item"><h3>Comparative advantage</h3><p>The ability to produce something at a lower opportunity cost than another producer.</p></article>
+            </div>
+        </section>
+
+        <section class="global-next-steps">
+            <p class="eyebrow">Keep exploring</p>
+            <h2>The global economy connects to everything.</h2>
+            <p>Exchange rates connect to finance. Trade connects to business. Comparative advantage connects to the economic choices countries make.</p>
+            <div class="hero-actions">
+                <a class="primary-link" href="economics.html">Explore Economics</a>
+                <a class="secondary-link" href="business.html">Explore Business</a>
+            </div>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <div>
+            <h2>Beyond the Dollar</h2>
+            <p>Making money, business, and economics easier to understand.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="money.html">Money</a>
+                <a href="economics.html">Economics</a>
+                <a href="business.html">Business</a>
+                <a href="global.html">Global Economy</a>
+                <a href="europe.html">Europe</a>
+                <a href="tools.html">Tools</a>
+                <a href="indicators.html">Indicators</a>
+            </div>
+            <p class="copyright">© 2026 Beyond the Dollar. Educational content only.</p>
+        </div>
+    </footer>
 
 </body>
 </html>
